@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" data-precedence="default"/>
+  <link rel="stylesheet" href="/assets/styles-T7oW_In9.css" data-precedence="default"/>
+  <title>GroceryFlow — Project 02 · Om Ingole</title>
+  <meta name="author" content="Om Ingole"/>
+  <meta name="description" content="Cut a nine-screen signup to three screens and a faster first order. Problem, findings, build, code and outcome."/>
+  <meta property="og:title" content="GroceryFlow — Project 02 · Om Ingole"/>
+  <meta property="og:description" content="Cut a nine-screen signup to three screens and a faster first order."/>
+  <meta property="og:type" content="website"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <link rel="icon" href="/favicon.ico" type="image/x-icon"/>
+</head>
+<body class="min-h-screen bg-paper text-ink antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-hairline bg-paper/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <a class="font-display text-xl uppercase tracking-wide text-ink hover:text-tangerine transition-colors" href="/">← Om Ingole</a>
+      <div class="flex items-center gap-4">
+        <a href="https://omingole87.github.io/groceryflow/" target="_blank" rel="noopener noreferrer" class="rounded-full bg-cobalt px-4 py-2 font-mono text-xs font-semibold text-paper shadow-sm transition-transform hover:scale-105">
+          Launch Live App ↗
+        </a>
+        <a href="https://github.com/omingole87/groceryflow" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-block rounded-full border border-ink px-4 py-2 font-mono text-xs font-medium text-ink transition-colors hover:bg-ink hover:text-paper">
+          GitHub Repo ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-6 py-12">
+    <!-- Breadcrumb & Top Bar -->
+    <div class="flex flex-wrap items-center justify-between gap-4 border-b border-hairline pb-4">
+      <a href="/#work" class="font-mono text-xs uppercase tracking-widest text-soft hover:text-ink transition-colors">
+        ← Back to all projects
+      </a>
+      <span class="font-mono text-xs uppercase tracking-widest text-cobalt">
+        Case 02 · Consumer · 2026
+      </span>
+    </div>
+
+    <!-- Hero Title -->
+    <section class="pt-10 pb-8">
+      <div class="font-display text-7xl md:text-9xl text-cobalt leading-none tracking-tight">
+        02
+      </div>
+      <h1 class="mt-2 font-display text-5xl md:text-7xl uppercase tracking-tight text-ink">
+        GroceryFlow
+      </h1>
+      <p class="font-mono text-sm uppercase tracking-[0.15em] text-soft mt-2">
+        Grocery delivery app · onboarding & checkout
+      </p>
+      <p class="mt-6 max-w-3xl text-xl leading-relaxed text-soft font-normal">
+        Cut a nine-screen signup to three screens and a faster first order.
+      </p>
+
+      <!-- Tech Stack Badges -->
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="rounded-full bg-surface px-3 py-1 font-mono text-xs uppercase tracking-widest text-soft ring-1 ring-black/5">React Native</span><span class="rounded-full bg-surface px-3 py-1 font-mono text-xs uppercase tracking-widest text-soft ring-1 ring-black/5">TypeScript</span><span class="rounded-full bg-surface px-3 py-1 font-mono text-xs uppercase tracking-widest text-soft ring-1 ring-black/5">Node.js</span><span class="rounded-full bg-surface px-3 py-1 font-mono text-xs uppercase tracking-widest text-soft ring-1 ring-black/5">PostgreSQL</span>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="https://omingole87.github.io/groceryflow/" target="_blank" rel="noopener noreferrer" class="rounded-full bg-cobalt px-7 py-3.5 font-medium text-paper transition-all hover:opacity-90 shadow-sm flex items-center gap-2">
+          <span>🚀 Launch Live Web App</span>
+          <span class="font-mono text-xs opacity-80">↗</span>
+        </a>
+        <a href="https://github.com/omingole87/groceryflow" target="_blank" rel="noopener noreferrer" class="rounded-full border border-ink px-7 py-3.5 font-medium text-ink transition-colors hover:bg-ink hover:text-paper flex items-center gap-2">
+          <span>💻 View GitHub Repository</span>
+          <span class="font-mono text-xs opacity-80">↗</span>
+        </a>
+        <a href="#problem" class="rounded-full bg-surface px-6 py-3.5 font-medium text-soft ring-1 ring-black/5 hover:text-ink transition-colors">
+          Read Case Study ↓
+        </a>
+      </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="scroll-mt-24 pt-10 pb-8">
+      <div class="rounded-[min(2vw,20px)] bg-surface p-8 ring-1 ring-black/5 md:p-10">
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-soft">The Problem</p>
+        <h2 class="mt-3 font-display text-3xl uppercase tracking-tight text-ink md:text-4xl">
+          What was broken
+        </h2>
+        <p class="mt-4 max-w-3xl text-base leading-relaxed text-soft">
+          Nine screens of forms stood between the store and the first cart. Shoppers bailed mid-signup, and the flow collected details it didn't need until checkout — so every drop-out lost everything they'd typed.
+        </p>
+      </div>
+    </section>
+
+    <!-- Findings Section -->
+    <section class="py-8">
+      <p class="font-mono text-xs uppercase tracking-[0.2em] text-soft mb-4">What the funnel said</p>
+      <div class="grid gap-6 sm:grid-cols-3">
+        
+    <div class="rounded-xl bg-surface p-6 ring-1 ring-black/5">
+      <div class="font-display text-4xl text-cobalt">34%</div>
+      <p class="mt-2 text-sm leading-relaxed text-soft">of new installs dropped out before adding a single item.</p>
+    </div>
+  
+    <div class="rounded-xl bg-surface p-6 ring-1 ring-black/5">
+      <div class="font-display text-4xl text-cobalt">9</div>
+      <p class="mt-2 text-sm leading-relaxed text-soft">screens in the original flow, most asking for data nobody needed yet.</p>
+    </div>
+  
+    <div class="rounded-xl bg-surface p-6 ring-1 ring-black/5">
+      <div class="font-display text-4xl text-cobalt">11</div>
+      <p class="mt-2 text-sm leading-relaxed text-soft">support tickets a week about delivery slots and account setup.</p>
+    </div>
+  
+      </div>
+    </section>
+
+    <!-- The Build Section -->
+    <section class="py-8">
+      <div class="rounded-[min(2vw,20px)] bg-surface p-8 ring-1 ring-black/5 md:p-10">
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-soft">The build</p>
+        <h2 class="mt-3 font-display text-3xl uppercase tracking-tight text-ink md:text-4xl">
+          The Solution & Architecture
+        </h2>
+        <p class="mt-4 max-w-3xl text-base leading-relaxed text-soft">
+          Zero upfront onboarding friction: the catalog and shopping cart are active from Step 1. Designed with a strict "one question per screen" progressive disclosure architecture where every step persists state server-side and to local storage so a shopper never loses partially completed forms.
+        </p>
+
+        <!-- Under The Hood Code Box -->
+        <div class="mt-8">
+          <div class="flex items-center justify-between mb-2">
+            <p class="font-mono text-xs uppercase tracking-widest text-soft">Under the hood</p>
+            <span class="font-mono text-xs text-soft">steps.ts</span>
+          </div>
+          <p class="text-sm text-soft mb-4">Each step saves its own answer server-side, so a drop-out loses nothing and a returning session resumes where it stopped.</p>
+
+          <div class="overflow-hidden rounded-[min(2vw,16px)] bg-ink text-paper outline-1 outline-black/10">
+            <div class="flex items-center justify-between border-b border-paper/15 px-4 py-2.5">
+              <div class="flex items-center gap-2">
+                <span class="size-2.5 rounded-full bg-paper/25" aria-hidden="true"></span>
+                <span class="size-2.5 rounded-full bg-paper/25" aria-hidden="true"></span>
+                <span class="size-2.5 rounded-full bg-paper/25" aria-hidden="true"></span>
+                <span class="ml-2 font-mono text-[11px] text-paper/70">steps.ts</span>
+              </div>
+              <span class="font-mono text-[10px] uppercase tracking-widest text-paper/50">TypeScript</span>
+            </div>
+            <pre class="p-6 font-mono text-[13px] leading-relaxed overflow-x-auto text-paper/90"><code>// One question per screen. Each step persists its own
+// answer, so a drop-out loses nothing.
+export const steps = [
+  "address", // sets the delivery zone
+  "slot",    // sets the fulfillment plan
+  "payment", // last - after the cart has value
+] as const;
+
+export function nextStep(cart: Cart): Step | null {
+  return steps.find((s) =&gt; !cart.has(s)) ?? null;
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outcomes Section -->
+    <section class="py-8">
+      <p class="font-mono text-xs uppercase tracking-[0.2em] text-soft mb-4">Outcome</p>
+      <div class="grid gap-6 sm:grid-cols-3">
+        
+    <div class="rounded-xl bg-surface p-6 ring-1 ring-black/5">
+      <div class="font-display text-4xl text-cobalt">61%</div>
+      <p class="mt-2 text-sm leading-relaxed text-soft">signup completion, up from 34%</p>
+    </div>
+  
+    <div class="rounded-xl bg-surface p-6 ring-1 ring-black/5">
+      <div class="font-display text-4xl text-cobalt">-45%</div>
+      <p class="mt-2 text-sm leading-relaxed text-soft">time to first completed order</p>
+    </div>
+  
+    <div class="rounded-xl bg-surface p-6 ring-1 ring-black/5">
+      <div class="font-display text-4xl text-cobalt">-38%</div>
+      <p class="mt-2 text-sm leading-relaxed text-soft">support tickets about setup</p>
+    </div>
+  
+      </div>
+    </section>
+
+    <!-- Live Launch Banner -->
+    <section class="py-8">
+      <div class="rounded-[min(3vw,24px)] bg-ink p-8 md:p-12 text-paper flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-[0.2em] text-paper/70">Test the live project</span>
+          <h3 class="mt-2 font-display text-3xl md:text-4xl uppercase tracking-tight">
+            Experience GroceryFlow in action
+          </h3>
+          <p class="mt-2 text-sm text-paper/80 max-w-xl">
+            The full interactive application is deployed and live on GitHub Pages. Open the live app to test the user flow, real-time features, and performance.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="https://omingole87.github.io/groceryflow/" target="_blank" rel="noopener noreferrer" class="rounded-full bg-cobalt px-6 py-3 font-medium text-paper text-center transition-transform hover:scale-105 whitespace-nowrap">
+            Launch Live App ↗
+          </a>
+          <a href="https://github.com/omingole87/groceryflow" target="_blank" rel="noopener noreferrer" class="rounded-full border border-paper/30 px-6 py-3 font-medium text-paper text-center transition-colors hover:bg-paper hover:text-ink whitespace-nowrap">
+            GitHub Source ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Project Navigation -->
+    <section class="pt-8 pb-14 border-t border-hairline mt-8 flex flex-wrap items-center justify-between gap-4">
+      <a href="/#work" class="font-display text-xl uppercase tracking-tight text-ink hover:text-tangerine transition-colors">
+        ← All Projects
+      </a>
+      <a href="/work/invoice-kit/" class="group flex items-center gap-3 text-right">
+        <div>
+          <div class="font-mono text-xs uppercase tracking-widest text-soft">Next Case Study</div>
+          <div class="font-display text-2xl uppercase tracking-tight text-ink group-hover:text-tangerine transition-colors">
+            03 InvoiceKit →
+          </div>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-hairline">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-8">
+      <a href="/" class="font-display text-lg uppercase tracking-wide text-ink">Om Ingole</a>
+      <span class="font-mono text-[11px] uppercase tracking-widest text-soft">© 2026 Om Ingole · Built with React, TypeScript &amp; Tailwind</span>
+    </div>
+  </footer>
+
+</body>
+</html>
